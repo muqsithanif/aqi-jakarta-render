@@ -69,3 +69,7 @@ python deploy_pythonanywhere/init_db.py
 python deploy_pythonanywhere/app.py
 ```
 Open your browser at `http://127.0.0.1:5000`.
+
+## License
+
+The source code is MIT-licensed; see [LICENSE](LICENSE). The licence does not cover the AQI data in `deploy_pythonanywhere/aqi baru.csv`, the trained model in `deploy_pythonanywhere/pkl/fitted_rf.pkl`, or the live AQICN readings. The data remain subject to the terms of their source.
